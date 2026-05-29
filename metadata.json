@@ -1,0 +1,6 @@
+{
+  "name": "Landing Page de Vendas",
+  "description": "Landing page profissional de vendas minimalista e de alta conversão para produtos digitais ou SaaS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
